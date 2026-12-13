@@ -1,60 +1,60 @@
 {
-  "checkedAt": "2026-12-13T03:01:35.367Z",
-  "overall": "outage",
+  "checkedAt": "2026-12-13T03:06:18.590Z",
+  "overall": "operational",
   "services": [
     {
       "id": "admin",
       "name": "School staff",
       "status": "up",
-      "ms": 709
+      "ms": 485
     },
     {
       "id": "guardian",
       "name": "Parent portal",
       "status": "up",
-      "ms": 582
+      "ms": 399
     },
     {
       "id": "portal",
       "name": "Student portal",
       "status": "up",
-      "ms": 635
+      "ms": 401
     },
     {
       "id": "apply",
       "name": "Admissions",
-      "status": "down",
-      "ms": 10002
+      "status": "up",
+      "ms": 497
     },
     {
       "id": "quiz",
       "name": "Quizzes",
       "status": "up",
-      "ms": 760
+      "ms": 408
     },
     {
       "id": "polling",
       "name": "Voting booth",
       "status": "up",
-      "ms": 756
+      "ms": 405
     },
     {
       "id": "website",
       "name": "Website",
       "status": "up",
-      "ms": 1244
+      "ms": 682
     },
     {
       "id": "api",
       "name": "Core system",
       "status": "up",
-      "ms": 778
+      "ms": 410
     },
     {
       "id": "media",
       "name": "Files and photos",
       "status": "up",
-      "ms": 439
+      "ms": 123
     }
   ]
 }
